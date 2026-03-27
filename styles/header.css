@@ -1,0 +1,145 @@
+header {
+  height: 100vh;
+  position: relative;
+
+  margin: 0;
+
+  & > img {
+    width: 100%;
+    height: 100%;
+
+    content: url(../assets/images/background-intro.png);
+
+    position: absolute;
+    top: -5%;
+  }
+
+   & > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 94px;
+    
+    position: relative;
+
+    /* If I use Margin-top here, the Father and the Child will colapse in only one. So I can't*/
+    padding-top: 120px;
+
+    & > img {
+      max-width: 100%;
+      max-height: 100%;
+
+      position: absolute;
+
+      z-index: -1;
+    }
+
+    & > div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 80px;
+
+      #profile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 56px;
+
+        #profile-picture {
+          position: relative;
+
+          &::before {
+            content: url("../assets/icons/code-symbol.svg");
+
+            position: absolute;
+            bottom: 0;
+            right: 0;
+          }
+
+          & > img {
+            width: 87.27px;
+
+            aspect-ratio: 1/1;
+            object-fit: cover;
+
+            padding: 4.5px;
+
+            border: 2px solid var(--red);
+            border-radius: 100%;
+        }
+        }
+
+        #presentation {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 20px;
+
+          #name-stack {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+
+            & > p {
+              color: var(--gray-200);
+              font-family: "Inconsolata";
+              font-size: 20px;
+              line-height: 120%;
+
+              & > span {
+                color: var(--red);
+              }
+            }
+
+            & > h1 {
+              font-family: "Asap", sans-serif;
+              font-size: 56px;
+              line-height: 120%;
+            }
+          }
+
+          p {
+            color: var(--gray-300);
+            font: var(--text-sm);
+            font-family: "Maven Pro";
+            line-height: 140%;
+            text-align: center;
+          }
+        }
+      }
+
+      #technologies {
+        width: 100%;
+
+        display: flex;
+        justify-content: space-between;
+        flex: none;
+
+        .technology {
+          color: var(--base-gray);
+          font-family: "Maven Pro", sans-serif;
+          font-size: 16px;
+          line-height: 140%;
+
+          display: flex;
+          align-items: center;
+          gap: 8px;
+
+          padding: 8px 16px;
+
+          background-color: var(--gray-400);
+          border-radius: 999px;
+
+          & > img {
+            width: 24px;
+
+            aspect-ratio: 1/1;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+  }
+}
