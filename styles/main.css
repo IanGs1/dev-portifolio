@@ -73,5 +73,10 @@ main {
         }
       }
     }
+
+    figure:hover {
+      border-radius: 12px;
+      border: 1.5px solid var(--gray-300);
+    }
   }
 }
