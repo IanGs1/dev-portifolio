@@ -4,7 +4,7 @@ main {
   align-items: center;
   gap: 56px;
 
-  margin-top: 129px;
+  margin-block: 129px 144px;
   
   #projects-title {
     display: flex;
